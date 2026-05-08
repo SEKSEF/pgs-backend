@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx @angular/cli version)",
+      "Bash(npx @angular/cli@latest new pgs-frontend --routing --style=scss --skip-git --skip-tests)",
+      "Bash(npx @angular/cli build)"
+    ]
+  }
+}
