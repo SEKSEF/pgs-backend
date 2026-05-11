@@ -41,7 +41,7 @@ public class InternshipService {
 
         SupervisorProfile supervisor = null;
         if (request.getSupervisorId() != null) {
-            supervisor = supervisorProfileRepository.findById(request.getSupervisorId())
+            supervisor = supervisorProfileRepository.findByUserId(request.getSupervisorId())
                     .orElseThrow(() -> new ResourceNotFoundException("Supervisor not found: " + request.getSupervisorId()));
         }
 
