@@ -45,6 +45,7 @@ public class InternshipService {
                     .orElseThrow(() -> new ResourceNotFoundException("Supervisor not found: " + request.getSupervisorId()));
         }
 
+
         Internship internship = Internship.builder()
                 .application(application)
                 .supervisor(supervisor)
